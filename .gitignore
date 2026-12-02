@@ -1,0 +1,14 @@
+# Credenciales locales / produccion
+config/env.php
+.env
+
+# Archivos subidos por usuarios en tiempo de ejecucion
+storage/uploads/*
+!storage/uploads/.htaccess
+!storage/uploads/demo_*.dat
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
